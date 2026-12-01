@@ -26,6 +26,7 @@ I build machine learning systems across domains, from [nephrology](https://www.u
 ## Selected work
 
 - **CircumScore**: ML-based surgical outcome prediction tool; paper published in [BMC Urology](https://doi.org/10.1186/s12894-026-02072-x)
+- **kfre**: Open-source Kidney Failure Risk Equation library for Python and R; paper published in [SoftwareX](https://doi.org/10.1016/j.softx.2026.102917)
 
 ---
 
