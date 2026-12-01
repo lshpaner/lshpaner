@@ -2,7 +2,7 @@
 
 Data Scientist at **[UCLA Health](https://mii.ucla.edu/people/leon-shpaner-ms)**, instructor at **[UCLA Extension](https://www.uclaextension.edu/instructors/leon-shpaner)** adjunct professor at **[University of San Diego](https://www.sandiego.edu/directory/biography.php?profile_id=12138)**, and co-founder of **[Data Science Dynamics](https://datasciencedynamics.com/).**
 
-I build clinical machine learning systems across [nephrology](https://www.uclahealth.org/programs/cure-ckd/our-team), oncology NLP, and urology, and develop open-source tools for reproducible data science.
+I build clinical machine learning systems across [nephrology](https://www.uclahealth.org/programs/cure-ckd/our-team), oncology NLP, and [urology](https://flask.leonshpaner.com/circumscore/), and develop open-source tools for reproducible data science.
 
 ---
 
